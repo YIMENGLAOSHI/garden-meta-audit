@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 34 次提交 · **千界花园 K4 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-meta-audit/commits/main) · **千界花园 K4 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 对全部 garden-* 仓执行只读元审计：结构完整性/台账 schema/垃圾文件/CI 结论/FCF 迁移状态；公开报告，不改任何仓。
 
@@ -49,12 +49,12 @@ python3 -m compileall -q tools
 
 | 项目 | 关系 |
 |---|---|
-| [garden-index](https://github.com/yimeng2026/garden-index) | 目录交叉核对 |
-| [garden-fcf](https://github.com/yimeng2026/garden-fcf) | FCF 迁移状态 |
-| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | 台账一致性 |
+| [garden-index](https://github.com/YIMENGLAOSHI/garden-index) | 目录交叉核对 |
+| [garden-fcf](https://github.com/YIMENGLAOSHI/garden-fcf) | FCF 迁移状态 |
+| [garden-null-registry](https://github.com/YIMENGLAOSHI/garden-null-registry) | 台账一致性 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
